@@ -138,7 +138,7 @@ const RECIPES = [
   {
     key: 'TuscanSoup',
     label: 'Tuscan Soup',
-    image: '../Image/TuscanSoup.jpg',
+    image: '../Image/tuscansoup.png',
      video: "https://drive.google.com/file/d/1YRXicPbv3r9zPWGAaLy98cAPBIDoymYk/view?usp=drive_link",
     tags: ['sausage', 'potato', 'soup', 'italian', 'european'],
     categories: { cuisine: 'european', ingredient: ['pork'], type: ['soups', 'carbs'] } // verify sausage/potato
@@ -320,6 +320,14 @@ const RECIPES = [
 
   // ── CARBS ────────────────────────────────────
 
+ {
+    key: 'WildRice',
+    label: 'Wild Rice',
+    image: '../Image/steak_wildrice.png',
+    video: '../vid/temp.mp4',
+    tags: ['wildrice', 'rice', 'bonebroth', 'butter', 'ricecooker', 'easy', 'side'],
+    categories: { cuisine: 'american', ingredient: ['rice'], type: ['carbs'] }
+},
   {
     key: 'BakedLoadedPotato',
     label: 'Baked Loaded Potato',
@@ -514,6 +522,33 @@ const RECIPES = [
 
   // ── NO CARB ──────────────────────────────────
 
+  {
+    key: 'Steak',
+    label: 'Skillet Steak',
+    image: '../Image/steak_wildrice.png',
+    video: '../vid/temp.mp4',
+    tags: ['steak', 'beef', 'american', 'castiron', 'butter', 'garlic', 'rosemary', 'thyme', 'whiskey', 'easy'],
+    categories: { cuisine: 'american', ingredient: ['beef'], type: ['no-carbs'] }
+},
+  
+{
+    key: 'SriLankanFishCutlets',
+    label: 'Sri Lankan Fish Cutlets',
+    image: '../Image/fishcutlets.png',
+    video: '../vid/temp.mp4',
+    tags: ['fish', 'seafood', 'srilankan', 'sri-lankan', 'south-asian', 'potato', 'spicy', 'curry-leaves', 'fried', 'cutlets', 'mackerel', 'tuna'],
+    categories: { cuisine: 'south-asian', ingredient: ['seafood'], type: [] }
+},
+
+
+{
+    key: 'HarissaCarrots',
+    label: 'Harissa Roasted Carrots',
+    image: '../Image/steak_wildrice.png',
+    video: '../vid/temp.mp4',
+    tags: ['carrots', 'harissa', 'roasted', 'vegetarian', 'spicy', 'mediterranean', 'side'],
+    categories: { cuisine: 'mediterranean', ingredient: ['quick'], type: ['no-carbs'] }
+},
   {
     key: 'AsianMarinade',
     label: 'Asian Marinade',
