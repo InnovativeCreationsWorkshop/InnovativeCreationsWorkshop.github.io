@@ -295,7 +295,7 @@ const RECIPES = [
     key: 'JapaneseCurry',
     label: 'Japanese Curry',
     image: '../Image/japcurry.png',
-     video: "../vid/bigmacsalad.mp4",
+     video: "../vid/bigmacsala.mp4",
     tags: ['curry', 'japanese', 'asian'],
     categories: { cuisine: 'asian', ingredient: ['chicken'], type: ['curry'] } // verify protein — beef/pork/chicken?
   },
