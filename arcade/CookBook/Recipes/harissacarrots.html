@@ -1,0 +1,91 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Harissa Roasted Carrots</title>
+
+</head>
+<body data-page="HarissaCarrots">
+
+<div class="card">
+    <div class="left">
+        <h1>HARISSA ROASTED CARROTS</h1>
+
+        <div class="stars"> ★<p> Easy</p></div>
+        <div class="meta">total time: 40–55 minutes</div>
+        <div class="meta">Sweet, tender roasted carrots with a smoky, spicy harissa kick. An easy side dish that pairs perfectly with your favorite protein.</div>
+
+        <img src="" alt="Harissa roasted carrots" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Cut the carrots at an angle for a little extra surface area and a nice presentation.</li>
+                <li>Spread the carrots out in a single layer so they roast instead of steam.</li>
+                <li>Adjust the amount of harissa seasoning depending on how much heat you like.</li>
+                <li>Great alongside steak, chicken, pork, or fish.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Carrots, peeled and washed</li>
+                <li>Olive oil</li>
+            </ul>
+            <ul>
+                <li>Salt</li>
+                <li>Black pepper</li>
+                <li>Harissa seasoning</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Preheat the oven to 375°F.</li>
+                <li>Peel and thoroughly wash the carrots.</li>
+                <li>Cut the carrots into approximately 1/4-inch rounds at an angle.</li>
+                <li>Place the carrots in an oven-safe baking pan.</li>
+                <li>Drizzle generously with olive oil and season with salt, black pepper, and harissa seasoning.</li>
+                <li>Toss everything together until the carrots are evenly coated.</li>
+                <li>Place the pan in the oven and roast for 30–45 minutes, or until the carrots are tender and nicely roasted. Cooking time may vary depending on thickness.</li>
+                <li>Remove from the oven and serve alongside your favorite protein!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="..\Script\recipes.js"></script>
+<script src="..\Script\nav.js"></script>
+<script>
+  const key    = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+  if (recipe && recipe.video) {
+    window.open(recipe.video, '_blank');
+  }
+}
+
+</script>
+
+
+</body>
+</html>
+```
