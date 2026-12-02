@@ -1,0 +1,90 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Bone Broth Wild Rice</title>
+
+</head>
+<body data-page="WildRice">
+
+<div class="card">
+    <div class="left">
+        <h1>BONE BROTH WILD RICE</h1>
+
+        <div class="stars"> ★<p> Easy</p></div>
+        <div class="meta">total time: 45–60 minutes (depending on rice cooker)</div>
+        <div class="meta">Simple, hearty wild rice cooked in a rich combination of bone broth and water, finished with butter and salt. Let the rice cooker do the work.</div>
+
+        <img src="" alt="Bone broth wild rice" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Washing the rice helps remove excess starch and loose debris.</li>
+                <li>Remove any flaky or floating bits during rinsing.</li>
+                <li>Don't lift the lid or stir the rice while it cooks. Let the rice cooker do its thing.</li>
+                <li>Cooking times and liquid absorption can vary depending on the type of wild rice and rice cooker.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>1 cup wild rice</li>
+                <li>1 cup bone broth</li>
+                <li>1 cup water</li>
+            </ul>
+            <ul>
+                <li>1 tablespoon butter</li>
+                <li>Salt, to taste</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Place the wild rice in a fine-mesh strainer and rinse thoroughly under cold water. Remove any loose, flaky, or floating bits.</li>
+                <li>Add the rinsed rice to your rice cooker.</li>
+                <li>Pour in equal parts bone broth and water. For every 1 cup of rice, use 1 cup of bone broth and 1 cup of water (2 cups total liquid).</li>
+                <li>Add 1 tablespoon of butter and season with salt.</li>
+                <li>Close the rice cooker and let it cook through its normal cooking cycle. Don't open the lid, stir, or disturb the rice while it cooks.</li>
+                <li>Once the rice cooker indicates that it's finished, let the rice sit briefly if needed.</li>
+                <li>Open the lid, fluff the rice with a fork, and serve!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="..\Script\recipes.js"></script>
+<script src="..\Script\nav.js"></script>
+<script>
+  const key    = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+  if (recipe && recipe.video) {
+    window.open(recipe.video, '_blank');
+  }
+}
+
+</script>
+
+
+</body>
+</html>
+```
