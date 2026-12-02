@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Sri Lankan Fish Cutlets</title>
+
+</head>
+<body data-page="SriLankanFishCutlets">
+
+<div class="card">
+    <div class="left">
+        <h1>SRI LANKAN FISH CUTLETS</h1>
+
+        <div class="stars"> ★<p> Medium</p></div>
+        <div class="meta">total time: 60–90 minutes</div>
+        <div class="meta">Crispy golden bites packed with spiced potatoes, fish, curry leaves, chilies, and warm Sri Lankan spices. Perfectly crunchy on the outside and flavorful on the inside.</div>
+
+        <img src="" alt="Sri Lankan Fish Cutlets" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Mackerel is my preferred fish for this recipe, but canned tuna works great too.</li>
+                <li>Wet your hands when shaping the cutlets to prevent the mixture from sticking.</li>
+                <li>An ice cream scoop helps create evenly sized cutlets.</li>
+                <li>Don't make the frying oil too hot. You want a golden crust without burning the outside before the inside heats through.</li>
+                <li>Serve with fresh cilantro and spicy Sri Lankan chili ketchup.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Fish of choice (mackerel preferred, or tuna)</li>
+                <li>Potatoes, peeled and boiled</li>
+                <li>Red onion, finely chopped</li>
+                <li>Thai or serrano chilies, finely chopped</li>
+                <li>Fresh curry leaves, chopped</li>
+                <li>Garlic, minced</li>
+                <li>Coconut oil</li>
+                <li>Cardamom pods</li>
+            </ul>
+            <ul>
+                <li>1 cinnamon stick</li>
+                <li>Curry powder</li>
+                <li>Chili powder</li>
+                <li>Black pepper</li>
+                <li>Turmeric</li>
+                <li>Salt, to taste</li>
+                <li>Fresh lime juice</li>
+                <li>Fresh cilantro, for serving</li>
+                <li>Spicy Sri Lankan chili ketchup</li>
+            </ul>
+        </div>
+
+        <h2>BREADING</h2>
+        <div class="ingredients">
+            <ul>
+                <li>All-purpose flour</li>
+                <li>Water</li>
+            </ul>
+            <ul>
+                <li>Bread crumbs</li>
+                <li>OR eggs for an egg wash</li>
+            </ul>
+        </div>
+
+        <h2>FOR FRYING</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Neutral oil or coconut oil</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Finely chop the red onion, Thai or serrano chilies, and curry leaves. Set aside.</li>
+
+                <li>Peel and boil the potatoes until fork-tender. Drain and mash until smooth. Set aside.</li>
+
+                <li>Heat coconut oil in a pan over medium heat. Add the cardamom pods, cinnamon stick, garlic, and chopped onion. Cook for about a minute until fragrant.</li>
+
+                <li>Add the chopped chilies and curry leaves. Stir everything together and let the aromatics cook.</li>
+
+                <li>Add the mashed potatoes to the pan. Season with curry powder, chili powder, black pepper, and turmeric. Mix thoroughly until the spices are evenly distributed.</li>
+
+                <li>Add your fish of choice. Canned mackerel in water is preferred, but canned tuna works too. Drain canned fish before adding. If using fresh fish, cook it fully before mixing it in.</li>
+
+                <li>Add salt and fresh lime juice. Mix everything together until the fish and potatoes are evenly combined.</li>
+
+                <li>Remove the mixture from the heat and allow it to cool completely before shaping.</li>
+
+                <li>Using wet hands or an ice cream scoop, portion the mixture into smaller balls. Roll them between your hands to create smooth, even shapes.</li>
+
+                <li>Prepare your breading station. Mix flour and water into a smooth dipping mixture. Alternatively, prepare an egg wash.</li>
+
+                <li>Dip each cutlet into the flour mixture or egg wash, then coat thoroughly with bread crumbs.</li>
+
+                <li>Heat neutral oil or coconut oil in a deep pot over medium heat. Bring the oil to approximately 350°F. Avoid overheating the oil, as the outside can burn before the cutlets are properly heated through.</li>
+
+                <li>Carefully lower the cutlets into the hot oil in small batches. Deep-fry until golden brown and crispy, turning as needed.</li>
+
+                <li>Remove the cutlets and place them on a paper towel-lined plate or wire rack to drain excess oil.</li>
+
+                <li>Top with fresh cilantro and serve hot with spicy Sri Lankan chili ketchup. Enjoy!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="../recipes.js"></script>
+<script src="../Recipes/nav.js"></script>
+<script>
+  const key = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+    if (recipe && recipe.video) {
+      window.open(recipe.video, '_blank');
+    }
+  }
+</script>
+
+</body>
+</html>
