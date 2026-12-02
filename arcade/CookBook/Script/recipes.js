@@ -523,7 +523,7 @@ const RECIPES = [
   // ── NO CARB ──────────────────────────────────
 
   {
-    key: 'Steak',
+    key: 'SkilletSteak',
     label: 'Skillet Steak',
     image: '../Image/steak_wildrice.png',
     video: '../vid/temp.mp4',
