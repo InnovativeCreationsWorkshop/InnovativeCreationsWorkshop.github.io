@@ -229,7 +229,7 @@ const RECIPES = [
   {
     key: 'YamitsukiShioKyabetsu',
     label: 'Yamitsuki Shio Kyabetsu',
-    image: '../Image/YamitsukiShioKyabetsu.jpg',
+    image: '../Image/kyabetsu.png',
      video: "../vid/bigmacsalad.mp4",
     tags: ['cabbage', 'salad', 'japanese', 'asian', 'quick', 'vegetarian'],
     categories: { cuisine: 'asian', ingredient: ['veg-protein', 'quick'], type: ['salads', 'no-carbs'] } 
