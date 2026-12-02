@@ -1,0 +1,95 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Skillet Steak</title>
+
+</head>
+<body data-page="PerfectSteak">
+
+<div class="card">
+    <div class="left">
+        <h1>SKILLET STEAK</h1>
+
+        <div class="stars"> ★<p> Easy</p></div>
+        <div class="meta">total time: 20–25 minutes</div>
+        <div class="meta">A rich, buttery steak with a golden sear, aromatic herbs, garlic, and an optional whiskey butter sauce. Simple ingredients, big flavor.</div>
+
+        <img src="" alt="" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Make sure your steak is completely thawed before cooking. Pat it dry for the best crust.</li>
+                <li>Butter may not be necessary at the beginning if your steak has plenty of marbling.</li>
+                <li>Rosemary, thyme, and garlic bring out the best in the steak. Whiskey is optional but makes an excellent pan sauce.</li>
+                <li>Cooking time depends on steak thickness and desired doneness. Use a meat thermometer (130℉ to 135℉) for best results.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>1 steak (completely thawed)</li>
+                <li>Salt and black pepper</li>
+                <li>1 tablespoon butter (optional, for initial searing)</li>
+                <li>1 tablespoon butter per steak</li>
+            </ul>
+            <ul>
+                <li>Fresh rosemary</li>
+                <li>Fresh thyme</li>
+                <li>2–3 garlic cloves, lightly crushed</li>
+                <li>A splash of whiskey (optional)</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Make sure the steak is completely thawed. Pat it dry and season generously with salt and black pepper.</li>
+                <li>Heat a cast-iron skillet until very hot. Add a tablespoon of butter if desired, depending on how much natural fat the steak has.</li>
+                <li>Place the steak in the hot skillet and immediately reduce the heat to medium or medium-low, depending on how hot the pan is.</li>
+                <li>Let the steak cook undisturbed for approximately 6 minutes, allowing a nice crust to develop.</li>
+                <li>Add one tablespoon of butter per steak along with rosemary, thyme, and garlic.</li>
+                <li>Flip the steak and let it cook for approximately another 6 minutes. Spoon the melted herb butter over the steak as it cooks.</li>
+                <li>For an optional whiskey butter sauce, remove the steak from the pan once it reaches your desired doneness. Carefully add a splash of whiskey to the pan over reduced heat, scraping up the flavorful browned bits. Let the alcohol cook off, then spoon the sauce over the steak. Never pour alcohol directly from the bottle into a hot skillet or ignite it.</li>
+                <li>Let the steak rest for a few minutes before serving so the juices can redistribute.</li>
+                <li>Serve with whatever sides you like and enjoy!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="..\Script\recipes.js"></script>
+<script src="..\Script\nav.js"></script>
+<script>
+  const key    = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+  if (recipe && recipe.video) {
+    window.open(recipe.video, '_blank');
+  }
+}
+
+</script>
+
+
+</body>
+</html>
+```
