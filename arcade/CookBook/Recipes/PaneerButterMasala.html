@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Paneer Butter Masala</title>
+
+</head>
+<body data-page="PaneerButterMasala">
+
+<div class="card">
+    <div class="left">
+        <h1>PANEER BUTTER MASALA</h1>
+
+        <div class="stars"> ★<p> Medium</p></div>
+        <div class="meta">total time: 45–60 minutes</div>
+        <div class="meta">Rich, creamy, and buttery Indian curry made with homemade tomato masala, aromatic spices, and soft cubes of paneer. Finished with kasuri methi, cream, and fresh cilantro. Perfect over rice or alongside warm naan.</div>
+
+        <img src="" alt="Paneer Butter Masala" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Cashews are completely optional. The sauce is delicious without them too.</li>
+                <li>Soaking paneer in warm salted water helps soften it before adding it to the curry.</li>
+                <li>You can quickly pan-fry the paneer cubes before adding them to the sauce if you prefer a little golden crust.</li>
+                <li>Remove the bay leaf and cardamom pods before blending the sauce.</li>
+                <li>Adjust Kashmiri chili and Thai chilies depending on your preferred spice level.</li>
+                <li>Kasuri methi (dried fenugreek leaves) is an important finishing ingredient. Crush it between your palms before adding.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>1 brick paneer</li>
+                <li>6 Roma tomatoes, chopped</li>
+                <li>Red onion, sliced</li>
+                <li>Red onion, finely chopped (for finishing)</li>
+                <li>Garlic, finely chopped</li>
+                <li>Fresh ginger, finely chopped</li>
+                <li>2 Thai chilies</li>
+                <li>2 red chilies</li>
+                <li>1 bay leaf</li>
+                <li>2 cardamom pods</li>
+            </ul>
+            <ul>
+                <li>Yogurt</li>
+                <li>Kashmiri chili powder</li>
+                <li>Coriander powder</li>
+                <li>Turmeric</li>
+                <li>Butter or ghee</li>
+                <li>Cashews (optional)</li>
+                <li>Salt, to taste</li>
+                <li>Sugar, to taste</li>
+                <li>Kasuri methi (dried fenugreek leaves)</li>
+                <li>Heavy cream, for garnish</li>
+                <li>Fresh cilantro, for garnish</li>
+            </ul>
+        </div>
+
+        <h2>FOR SERVING</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Basmati rice</li>
+                <li>Naan or roti (optional)</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Chop 6 Roma tomatoes. Slice one portion of red onion and finely chop another portion for the finishing stage. Finely chop the garlic and ginger. Set everything aside.</li>
+
+                <li>In a bowl, prepare the masala mixture by combining yogurt, Kashmiri chili powder, coriander powder, turmeric, and approximately 1 tablespoon of butter. Mix until combined and set aside.</li>
+
+                <li>Heat butter or ghee in a large pan over medium heat.</li>
+
+                <li>Add the bay leaf and cardamom pods. Add the ginger and garlic and cook until fragrant.</li>
+
+                <li>Add the two Thai chilies, followed by the sliced red onion. Cook until the onion becomes translucent.</li>
+
+                <li>Reduce the heat and add the yogurt masala mixture. Stir continuously until everything is incorporated.</li>
+
+                <li>Add the two red chilies and cashews if using.</li>
+
+                <li>Add the chopped Roma tomatoes and season with salt and additional chili powder to taste.</li>
+
+                <li>Add a little water to help everything cook down. Let the mixture simmer until the tomatoes become very soft and mushy and the flavors come together.</li>
+
+                <li>Remove the bay leaf and cardamom pods from the mixture.</li>
+
+                <li>Transfer the sauce to a blender and blend until completely smooth. Set aside.</li>
+            </ol>
+
+            <h2>PREP THE PANEER</h2>
+
+            <ol>
+                <li>Cut the paneer brick into bite-sized cubes.</li>
+
+                <li>Place the cubes in a bowl of warm salted water and let them soak until softened.</li>
+
+                <li>Drain the paneer before using. If desired, quickly pan-fry the cubes in a little butter or ghee until lightly golden. This step is optional.</li>
+            </ol>
+
+            <h2>FINISH THE BUTTER MASALA</h2>
+
+            <ol>
+                <li>Using the same pan, add a generous amount of butter.</li>
+
+                <li>Add the finely chopped red onion and some Kashmiri chili powder. Fry until fragrant and the onion begins to soften.</li>
+
+                <li>Pour the blended tomato masala sauce back into the pan. Stir everything together.</li>
+
+                <li>Add salt and sugar to taste. Adjust the seasoning until the sauce has the balance you like.</li>
+
+                <li>Add kasuri methi, crushing the dried leaves between your palms before adding them to release their aroma.</li>
+
+                <li>Gently toss in the prepared paneer cubes, making sure they are coated in the sauce.</li>
+
+                <li>Let everything cook together for a couple of minutes so the paneer absorbs some of the masala.</li>
+
+                <li>Finish with fresh cilantro and a drizzle of heavy cream.</li>
+
+                <li>Serve hot over basmati rice, with naan or roti on the side if desired. Enjoy!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="../recipes.js"></script>
+<script src="../Recipes/nav.js"></script>
+<script>
+  const key = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+    if (recipe && recipe.video) {
+      window.open(recipe.video, '_blank');
+    }
+  }
+</script>
+
+</body>
+</html>
