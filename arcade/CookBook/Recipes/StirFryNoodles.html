@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Stir Fry Noodles</title>
+
+</head>
+<body data-page="StirFryNoodles">
+
+<div class="card">
+    <div class="left">
+        <h1>STIR FRY NOODLES</h1>
+
+        <div class="stars"> ★<p> Easy</p></div>
+        <div class="meta">total time: 20–30 minutes</div>
+        <div class="meta">A simple, customizable noodle stir fry with crunchy vegetables, savory soy sauce, Chinese cooking wine, and toasted sesame oil. Use whatever vegetables or protein you have on hand. Perfect for an easy weeknight meal.</div>
+
+        <img src="" alt="Stir Fry Noodles" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>Chow mein stir fry noodles are recommended, but almost any noodle will work.</li>
+                <li>Use whatever vegetables you have available. Frozen vegetables work too, but be mindful of their water content.</li>
+                <li>Don't overcrowd the pan. Too many vegetables can release excess moisture and make the noodles soggy.</li>
+                <li>Feel free to add your favorite protein, such as shrimp, chicken, beef, or pork.</li>
+                <li>Adjust the soy sauce, sesame oil, and sweetener to your taste.</li>
+                <li>Serve with Chinese hot sauce for an extra kick.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Chow mein stir fry noodles (recommended)</li>
+                <li>Onion, sliced</li>
+                <li>Celery, chopped</li>
+                <li>Cabbage, sliced</li>
+                <li>Additional vegetables of choice</li>
+                <li>Cooking oil</li>
+            </ul>
+            <ul>
+                <li>Soy sauce</li>
+                <li>Chinese cooking wine (Shaoxing wine)</li>
+                <li>Sesame oil</li>
+                <li>Sugar or preferred sweetener</li>
+                <li>Green onions, for garnish</li>
+                <li>Chinese hot sauce, for serving</li>
+            </ul>
+        </div>
+
+        <h2>OPTIONAL ADDITIONS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Shrimp</li>
+                <li>Chicken</li>
+            </ul>
+            <ul>
+                <li>Beef</li>
+                <li>Pork</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Choose your noodles. Chow mein stir fry noodles are recommended, but any noodles you enjoy will work.</li>
+
+                <li>Cook the noodles according to the package instructions. Drain and set aside.</li>
+
+                <li>Prepare your vegetables by slicing the onion, chopping the celery, and slicing the cabbage. Prepare any additional vegetables you want to include.</li>
+
+                <li>If adding protein, cook it in the wok or large pan first until fully cooked. Remove and set aside.</li>
+
+                <li>Heat cooking oil in a large pan or wok over medium-high to high heat.</li>
+
+                <li>Add the onion, celery, and cabbage. Stir fry until the vegetables begin to soften but still have some crunch.</li>
+
+                <li>Add any additional vegetables. If using frozen vegetables, allow excess moisture to cook off before continuing.</li>
+
+                <li>Add the cooked noodles to the pan. Toss everything together until the noodles are mixed evenly with the vegetables.</li>
+
+                <li>Add soy sauce, Chinese cooking wine, sesame oil, and sugar or your preferred sweetener.</li>
+
+                <li>Return any cooked protein to the pan if using.</li>
+
+                <li>Toss everything together thoroughly until the noodles are evenly coated and the sauce is distributed throughout.</li>
+
+                <li>Taste and adjust the soy sauce, sesame oil, or sweetener as needed.</li>
+
+                <li>Remove from heat and garnish with freshly chopped green onions.</li>
+
+                <li>Serve hot with your favorite Chinese hot sauce and enjoy!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="../recipes.js"></script>
+<script src="../Recipes/nav.js"></script>
+<script>
+  const key = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+    if (recipe && recipe.video) {
+      window.open(recipe.video, '_blank');
+    }
+  }
+</script>
+
+</body>
+</html>
