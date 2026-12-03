@@ -524,6 +524,16 @@ const RECIPES = [
 
   
 {
+    key: 'PaneerButterMasala',
+    label: 'Paneer Butter Masala',
+    image: '../Image/paneer.png',
+    video: '../vid/temp.mp4',
+    tags: ['paneer', 'indian', 'south-asian', 'vegetarian', 'curry', 'butter', 'tomato', 'creamy', 'kashmiri-chili', 'cashew', 'fenugreek', 'garam-masala', 'cheese'],
+    categories: { cuisine: 'south-asian', ingredient: ['veg-protein'], type: ['curry'] }
+},
+
+
+  {
     key: 'CarneGuisada',
     label: 'Carne Guisada',
     image: '../Image/carneguisada.png',
