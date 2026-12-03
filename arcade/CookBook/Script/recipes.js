@@ -34,7 +34,7 @@ const RECIPES = [
   {
     key: 'CajunSausagePotatoSoup',
     label: 'Cajun Sausage Potato Soup',
-    image: '../Image/CajunSausagePotatoSoup.jpg',
+    image: '../Image/cajunsoup.png',
      video: "../vid/bigmacsalad.mp4",
     tags: ['sausage', 'potato', 'soup', 'american', 'spicy'],
     categories: { cuisine: 'american', ingredient: ['pork'], type: ['soups', 'carbs'] }
@@ -496,7 +496,7 @@ const RECIPES = [
   {
     key: 'tortadeasada',
     label: 'Torta de Asada',
-    image: '../Image/TortaDeAsada.jpg',
+    image: '../Image/torta.png',
      video: "https://drive.google.com/file/d/1Lo-RljJ3NbPmxmJG1n3My6tLJ4kreBqq/view?usp=drive_link",
     tags: ['torta', 'carne asada', 'beef', 'sandwich', 'mexican', 'latin'],
     categories: { cuisine: 'latin', ingredient: ['beef', 'pasta-bread'], type: ['carbs'] }
