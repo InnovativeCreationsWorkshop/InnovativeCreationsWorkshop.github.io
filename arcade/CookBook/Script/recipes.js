@@ -320,7 +320,18 @@ const RECIPES = [
 
   // ── CARBS ────────────────────────────────────
 
- {
+ 
+{
+    key: 'StirFryNoodles',
+    label: 'Stir Fry Noodles',
+    image: '../Image/stirfrynoodles.png',
+    video: '../vid/temp.mp4',
+    tags: ['noodles', 'stir-fry', 'chinese', 'asian', 'chow-mein', 'soy-sauce', 'sesame', 'cabbage', 'celery', 'vegetables', 'chicken', 'beef', 'pork', 'shrimp', 'easy', 'quick'],
+    categories: { cuisine: 'asian', ingredient: ['pasta-bread'], type: ['carbs'] }
+},
+
+  
+  {
     key: 'WildRice',
     label: 'Wild Rice',
     image: '../Image/steak_wildrice.png',
