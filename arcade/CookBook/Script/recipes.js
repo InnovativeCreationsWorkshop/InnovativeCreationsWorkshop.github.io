@@ -522,6 +522,17 @@ const RECIPES = [
 
   // ── NO CARB ──────────────────────────────────
 
+  
+{
+    key: 'CarneGuisada',
+    label: 'Carne Guisada',
+    image: '../Image/carneguisada.png',
+    video: '../vid/temp.mp4',
+    tags: ['beef', 'carne', 'guisada', 'mexican', 'latin', 'stew', 'tomato', 'jalapeno', 'poblano', 'enchilada', 'cotija', 'spanish-rice', 'beans', 'comfort-food'],
+    categories: { cuisine: 'latin', ingredient: ['beef'], type: ['no-carbs'] }
+},
+
+  
   {
     key: 'SkilletSteak',
     label: 'Skillet Steak',
