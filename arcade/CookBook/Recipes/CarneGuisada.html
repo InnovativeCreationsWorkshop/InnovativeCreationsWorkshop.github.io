@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="..\Template\temp_style.css">
+<title>Carne Guisada</title>
+
+</head>
+<body data-page="CarneGuisada">
+
+<div class="card">
+    <div class="left">
+        <h1>CARNE GUISADA</h1>
+
+        <div class="stars"> ★<p> Medium</p></div>
+        <div class="meta">total time: 1.5–2.5 hours</div>
+        <div class="meta">Tender chunks of seasoned beef simmered in a rich, savory tomato and pepper gravy. Make it from scratch with roasted vegetables or take the shortcut with red enchilada sauce. Perfect with Spanish rice, beans, and warm tortillas.</div>
+
+        <img src="" alt="Carne Guisada" class="food-image">
+        
+        <h2>NOTES</h2>
+            <div class="meta">
+                <li>There are two ways to make this: a homemade roasted tomato sauce or a quicker red enchilada sauce version.</li>
+                <li>Use jalapeño for more heat or poblano for a milder pepper flavor. You can also use both.</li>
+                <li>Let the beef simmer until tender. Tougher cuts need time to break down.</li>
+                <li>Mix flour with water before adding it to the stew to prevent lumps.</li>
+                <li>Adjust cayenne or chili powder depending on how much heat you like.</li>
+                <li>Serve with Spanish rice, pinto or black beans, and tortillas.</li>
+            </div>
+        
+        <button class="video-btn" onclick="openVideo()">Watch Video</button>
+    </div>
+
+    <div class="right">
+        <h2>INGREDIENTS</h2>
+        <div class="ingredients">
+            <ul>
+                <li>Beef chuck, diced into chunks</li>
+                <li>Cooking oil</li>
+                <li>Onion powder</li>
+                <li>Garlic powder</li>
+                <li>Salt</li>
+                <li>Cumin</li>
+                <li>1 onion, divided</li>
+                <li>Tomatoes</li>
+            </ul>
+            <ul>
+                <li>Jalapeño and/or poblano pepper</li>
+                <li>Caldo de tomate (Mexican tomato bouillon)</li>
+                <li>Cayenne or chili powder</li>
+                <li>Flour, for thickening</li>
+                <li>Water or beef broth</li>
+                <li>OR red enchilada sauce (shortcut method)</li>
+                <li>Cotija cheese, for serving</li>
+                <li>Hot sauce, optional</li>
+            </ul>
+        </div>
+
+        <h2>DIRECTIONS</h2>
+        <div class="directions">
+            <ol>
+                <li>Heat a little cooking oil in a large pan or Dutch oven over medium-high heat.</li>
+
+                <li>Add the diced beef chunks and season with onion powder, garlic powder, salt, and cumin.</li>
+
+                <li>Fry the beef until nicely browned on the outside. Work in batches if necessary so the meat sears instead of steams.</li>
+
+                <li>Choose one of the two sauce methods below.</li>
+            </ol>
+
+            <h2>METHOD 1 — HOMEMADE ROASTED TOMATO SAUCE</h2>
+
+            <ol>
+                <li>Move the browned beef to one side of the pan. Add some chopped onion alongside the meat.</li>
+
+                <li>On the other side of the pan, add a quartered onion, tomatoes, and your choice of jalapeño or poblano pepper.</li>
+
+                <li>Let the vegetables cook until the tomatoes are nicely roasted, softened, and slightly mushy.</li>
+
+                <li>Remove the roasted vegetables and transfer them to a blender. Blend until smooth.</li>
+
+                <li>Pour the blended tomato mixture back into the pan with the beef.</li>
+
+                <li>Add caldo de tomate, cumin, and cayenne or chili powder depending on your preferred spice level.</li>
+
+                <li>Add a little water or beef broth to loosen the sauce and stir everything together.</li>
+
+                <li>Mix flour with a little cold water to create a smooth slurry. Slowly stir it into the sauce until it reaches your desired thickness.</li>
+            </ol>
+
+            <h2>METHOD 2 — QUICK ENCHILADA SAUCE VERSION</h2>
+
+            <ol>
+                <li>Finely chop onion, jalapeño, and poblano pepper.</li>
+
+                <li>Add the chopped vegetables directly to the pan with the browned beef.</li>
+
+                <li>Fry everything together until the vegetables soften and become fragrant.</li>
+
+                <li>Pour in red enchilada sauce and stir until the beef is completely coated.</li>
+
+                <li>Add salt as needed and adjust the seasoning to taste.</li>
+
+                <li>If the sauce is too thick, add a little water or beef broth.</li>
+            </ol>
+
+            <h2>FINISHING THE STEW</h2>
+
+            <ol>
+                <li>For either method, cover the pan and reduce the heat to low. Let the beef simmer gently until fork-tender, stirring occasionally. Add more water or broth if the sauce gets too thick.</li>
+
+                <li>Once the beef is tender and the sauce has thickened, taste and adjust the salt and seasonings.</li>
+
+                <li>Serve hot alongside Spanish rice, your choice of pinto or black beans, and warm tortillas.</li>
+
+                <li>Finish with crumbled cotija cheese and hot sauce if you want some extra heat.</li>
+
+                <li>Dig in and enjoy!</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<div class="next-container">
+    <a href="#" class="prev-btn">← Previous</a>
+    <a href="../main.html" class="home-btn"> Home</a>
+    <a href="#" class="next-btn">Next Recipe →</a>
+</div>
+
+
+<script src="../recipes.js"></script>
+<script src="../Recipes/nav.js"></script>
+<script>
+  const key = document.body.dataset.page;
+  const recipe = RECIPES.find(r => r.key === key);
+
+  if (recipe && recipe.image) {
+    document.querySelector('.food-image').src = recipe.image;
+  }
+
+  function openVideo() {
+    if (recipe && recipe.video) {
+      window.open(recipe.video, '_blank');
+    }
+  }
+</script>
+
+</body>
+</html>
